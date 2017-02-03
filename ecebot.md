@@ -6,5 +6,6 @@ Ecebot is a modular slack bot written in ruby using the `slack-ruby-client` gem.
 Setting up the Environment
 ----
 The bot utilizes a postgres database. You will need to download and install postgres:
+
 ```sudo apt-get update
 sudo apt-get install postgresql postgresql-contrib```
