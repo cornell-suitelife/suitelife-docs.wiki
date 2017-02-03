@@ -9,3 +9,8 @@ The bot utilizes a postgres database. You will need to download and install post
 
     sudo apt-get update
     sudo apt-get install postgresql postgresql-contrib
+
+Next, run the `psql` command, this will allow you to execute queries directly:
+    sudo su - postgres
+    psql
+
