@@ -23,3 +23,18 @@ Now create a user, the desired database, and give the user access to that databa
 
 To leave psql, type `\q`
     
+Setting up the bot
+----
+
+Install ruby if you haven't already: `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+
+Once ruby is installed, install the bundler gem: `gem install bundler`
+
+Then, run `bundle install` to install the necessary gems
+
+Setting up environment variables:
+The bot uses DATABASE_USER, DATABASE_PASS, and DATABASE_NAME to connect to the postgres database. It might be best to set these variables in a script that also launches the bot.
+
+Initializing the database: run `rake db:schema:load` to initialize the necessary tables. (Make sure the environment variables are set!)
+
+Running the bot: `foreman start`
