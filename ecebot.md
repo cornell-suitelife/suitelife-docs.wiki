@@ -7,5 +7,5 @@ Setting up the Environment
 ----
 The bot utilizes a postgres database. You will need to download and install postgres:
 
-```sudo apt-get update
-sudo apt-get install postgresql postgresql-contrib```
+    sudo apt-get update
+    sudo apt-get install postgresql postgresql-contrib
