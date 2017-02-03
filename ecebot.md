@@ -24,8 +24,7 @@ To leave psql, type `\q`
     
 ## Setting up the bot
 
-### Install ruby if you haven't already
-`\curl -sSL https://get.rvm.io | bash -s stable --ruby`
+Install ruby if you haven't already: `\curl -sSL https://get.rvm.io | bash -s stable --ruby`
 
 Once ruby is installed, install the bundler gem: `gem install bundler`
 
