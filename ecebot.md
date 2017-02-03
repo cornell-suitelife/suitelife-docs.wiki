@@ -31,8 +31,16 @@ Once ruby is installed, install the bundler gem: `gem install bundler`
 Then, run `bundle install` to install the necessary gems
 
 Setting up environment variables:
-The bot uses DATABASE_USER, DATABASE_PASS, and DATABASE_NAME to connect to the postgres database. It might be best to set these variables in a script that also launches the bot.
+The bot uses DATABASE_USER, DATABASE_PASS, and DATABASE_NAME to connect to the postgres database. It might be best to set these variables in a script that also launches the bot. The bot will connect to slack through the SLACK_API_KEY environment variable.
 
 Initializing the database: run `rake db:schema:load` to initialize the necessary tables. (Make sure the environment variables are set!)
 
 Running the bot: `foreman start`
+
+Quick boot script:
+    export SLACK_API_KEY=<API_KEY>
+    export DATABASE_USER=<USERNAME>
+    export DATABASE_PASS=<PASSWORD>
+    export DATABASE_NAME=<DB_NAME>
+    foreman start
+
