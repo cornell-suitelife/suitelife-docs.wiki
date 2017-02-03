@@ -38,6 +38,7 @@ Initializing the database: run `rake db:schema:load` to initialize the necessary
 Running the bot: `foreman start`
 
 Quick boot script:
+
     export SLACK_API_KEY=<API_KEY>
     export DATABASE_USER=<USERNAME>
     export DATABASE_PASS=<PASSWORD>
